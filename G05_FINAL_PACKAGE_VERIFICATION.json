@@ -1,0 +1,17 @@
+{
+  "zip": "/mnt/data/Local_Voice_G05_Model_Whisper_v1.0.0.zip",
+  "sizeBytes": 231114,
+  "sha256": "4d5e866d0fc6dc3e91e2a19074bcb0d195f85cd186eb725f8869ee1da3dce8ab",
+  "crc": "PASS",
+  "rootChecksumEntries": 122,
+  "p14ChecksumEntries": 76,
+  "p15ChecksumEntries": 34,
+  "p14StageInventorySha256": "c02f7b5a90c5b52a73f16c3e2f767966b40d58f1ba56f7bced8af97e0130019c",
+  "p15StageInventorySha256": "a71d19f4a0f2e20bbad5654059a4c6f9d6ebc2325332f6af30d05280adb3c557",
+  "p14Static": "14/14 PASS",
+  "p14Node": "5/5 PASS",
+  "p15Host": "8/8 PASS",
+  "p23SelectedCompile": "PASS",
+  "androidAndDevice": "NOT_RUN_OWNER_DEFERRED_POST_G09",
+  "modelInference": "BLOCKED_STAGING_ONLY"
+}

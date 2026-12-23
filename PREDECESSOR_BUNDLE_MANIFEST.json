@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "bundle": "Local_Voice_G01_to_G05_Approved_Predecessor_Bundle_v1.0.0.zip",
+  "purpose": "One-file source handoff containing the actual approved Group ZIP artifacts G01 through G05 and their approval/sequence records for G06 preflight.",
+  "project": "Universal AI Voice & Writing Assistant — Free Android Edition",
+  "architectureBaseline": "v3.1.0",
+  "globalMasterPrompt": "v2.0.3",
+  "atomicPromptPackage": "v2.2.0",
+  "mandatoryGroupOrder": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09"
+  ],
+  "groups": [
+    {
+      "group": "G01",
+      "artifact": "Local_Voice_G01_Design_Foundation_v1.1.6.zip",
+      "version": "1.1.6",
+      "approvalStatus": "APPROVED",
+      "sha256": "df507c3058a2e7551f92c58110cf756585329391177222d9dce18ca1bd9c7da5",
+      "sizeBytes": 685562,
+      "zipCrc": "PASS",
+      "entryCount": 254,
+      "bundlePath": "01_APPROVED_GROUP_SUBMISSIONS/G01/Local_Voice_G01_Design_Foundation_v1.1.6.zip"
+    },
+    {
+      "group": "G02",
+      "artifact": "Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip",
+      "version": "1.0.2",
+      "approvalStatus": "APPROVED",
+      "sha256": "6aba7270ed7daa21f09682d56b1b89053dbe13d4c16e5ab25b8bcf7c8768d23a",
+      "sizeBytes": 312588,
+      "zipCrc": "PASS",
+      "entryCount": 155,
+      "bundlePath": "01_APPROVED_GROUP_SUBMISSIONS/G02/Local_Voice_G02_Implementation_and_Feasibility_v1.0.2.zip"
+    },
+    {
+      "group": "G03",
+      "artifact": "Local_Voice_G03_Native_App_Shell_and_Local_Data_v1.0.8.zip",
+      "version": "1.0.8",
+      "approvalStatus": "APPROVED",
+      "sha256": "5a97cbd0e75428d94e895d60777f19d56149e89c2297078ca4cf774e0cb132dc",
+      "sizeBytes": 388079,
+      "zipCrc": "PASS",
+      "entryCount": 200,
+      "bundlePath": "01_APPROVED_GROUP_SUBMISSIONS/G03/Local_Voice_G03_Native_App_Shell_and_Local_Data_v1.0.8.zip"
+    },
+    {
+      "group": "G04",
+      "artifact": "Local_Voice_G04_Implementation_and_Recording_Controls_v1.0.4.zip",
+      "version": "1.0.4",
+      "approvalStatus": "APPROVED",
+      "sha256": "cf4c875223cb7890b045bedcb7cb26294c64f1781b337c751f865ea9145e6797",
+      "sizeBytes": 230683,
+      "zipCrc": "PASS",
+      "entryCount": 123,
+      "bundlePath": "01_APPROVED_GROUP_SUBMISSIONS/G04/Local_Voice_G04_Implementation_and_Recording_Controls_v1.0.4.zip"
+    },
+    {
+      "group": "G05",
+      "artifact": "Local_Voice_G05_Model_Whisper_v1.0.0.zip",
+      "version": "1.0.0",
+      "approvalStatus": "APPROVED",
+      "sha256": "4d5e866d0fc6dc3e91e2a19074bcb0d195f85cd186eb725f8869ee1da3dce8ab",
+      "sizeBytes": 231114,
+      "zipCrc": "PASS",
+      "entryCount": 123,
+      "bundlePath": "01_APPROVED_GROUP_SUBMISSIONS/G05/Local_Voice_G05_Model_Whisper_v1.0.0.zip"
+    }
+  ],
+  "g06PredecessorRule": {
+    "directApprovedGroupZipPredecessors": [
+      "G01",
+      "G02",
+      "G03",
+      "G05"
+    ],
+    "earlierSequentialGroupIncludedNotDirectPredecessor": "G04",
+    "explanation": "The original Master Operating Prompt v2.0.3 direct predecessor matrix for G06 is G01, G02, G03 and G05. G04 is included because it is the preceding sequentially approved group before G05; it is not an additional direct G06 ZIP predecessor."
+  },
+  "approvalRecordFiles": [
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G01_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G02_APPROVED_BASELINE_REFERENCE.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G03_INDEPENDENT_APPROVAL_RECORD_v1.0.0.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G03_COMPLETION_REPORT.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G04_INDEPENDENT_APPROVAL_RECORD_v1.0.4.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G04_Approval_and_G05_Start_Authorization_v1.0.0.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G05_FINAL_APPROVAL_RECORD_v1.0.0.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G05_FINAL_PACKAGE_VERIFICATION.json",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G06_START_AUTHORIZATION_v1.0.0.md",
+    "02_APPROVAL_AND_SEQUENTIAL_AUTHORITY/G06_START_AUTHORIZATION_v1.0.0.md.sha256"
+  ],
+  "cautions": [
+    "A human-readable approval record is evidence of a decision, not a cryptographic signature; the package bytes plus SHA-256 are the artifact identity.",
+    "G02 approval is evidenced by G02_APPROVED_BASELINE_REFERENCE.md and the G06 authorization table; this file is not represented as a standalone G02 approval record.",
+    "Android Gradle/device/NDK/JNI validation remains Owner-deferred until post-G09; do not relabel these checks as PASS.",
+    "G05 model release records are STAGING. G06 may implement runtime/provider code and mock tests but may not promote models or claim actual model inference/benchmarks."
+  ]
+}
